@@ -80,7 +80,7 @@ document.getElementById("contactForm").addEventListener("submit", function (e) {
   e.preventDefault();
   const name = document.getElementById("name").value.trim();
   const message = document.getElementById("message").value.trim();
-  const text = "Halo BlackHand, saya " + name + ". " + message;
+  const text = "Halo BlackHard, saya " + name + ". " + message;
   window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
 });
 
