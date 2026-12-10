@@ -1,4 +1,4 @@
-// Nomor WhatsApp (format internasional tanpa +)
+Nomor WhatsApp (format internasional tanpa +)
 const WA_NUMBER = "6282183001690";
 
 // Daftar layanan. Ubah/tambah sesuai yang benar-benar Anda tawarkan.
