@@ -1,4 +1,5 @@
-Nomor WhatsApp (format internasional tanpa +)
+
+ (format internasional tanpa +)
 const WA_NUMBER = "6282183001690";
 
 // Daftar layanan. Ubah/tambah sesuai yang benar-benar Anda tawarkan.
@@ -85,4 +86,4 @@ document.getElementById("contactForm").addEventListener("submit", function (e) {
 });
 
 // Tahun footer
-document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("year").textContent = new Date()
