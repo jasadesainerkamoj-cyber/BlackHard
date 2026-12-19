@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlackHard — Jasa Desain Grafis</title>
+<meta name="description" content="Jasa desain grafis di Timika. Poster, company profile, kaos, dan materi promo untuk UMKM dan bisnis. Melayani lokal Timika dan klien nasional secara remote.">
+<meta name="theme-color" content="#0a0a0a">
+<meta property="og:title" content="BlackHard — Jasa Desain Grafis">
+<meta property="og:description" content="Poster, company profile, kaos, dan materi promo. Timika dan nasional.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#0a0a0a;--bg-alt:#111111;--card:#161616;--text:#f5f5f5;--muted:#a0a0a0;--red:#e10600;--border:#262626}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:var(--red);text-decoration:none}
+.red{color:var(--red)}
+.navbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:16px 6%;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.navbar.scrolled{background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-color:var(--border)}
+.logo{color:#fff;font-weight:800;letter-spacing:3px;font-size:1.1rem}
+.logo span{color:var(--red)}
+#navMenu{display:flex;gap:26px}
+#navMenu a{color:var(--text);font-size:.95rem;transition:color .2s}
+#navMenu a:hover{color:var(--red)}
+.menu-toggle{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer}
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 6% 60px;background:radial-gradient(circle at 80% 20%,rgba(225,6,0,.18),transparent 45%),linear-gradient(180deg,#0a0a0a,#0f0f0f)}
+.hero-content{max-width:760px}
+.tag{color:var(--muted);font-size:.85rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1;margin-bottom:18px}
+.lead{color:var(--muted);font-size:1.1rem;margin-bottom:30px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 26px;border-radius:6px;font-weight:600;border:1px solid var(--red);cursor:pointer;font-size:1rem;transition:all .25s}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:#b80500;transform:translateY(-2px)}
+.btn-outline{background:transparent;color:#fff}
+.btn-outline:hover{background:var(--red);transform:translateY(-2px)}
+.section{padding:100px 6%}
+.section.alt{background:var(--bg-alt)}
+.section h2{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:14px}
+.sub{color:var(--muted);margin-bottom:16px}
+.grid{display:grid;gap:24px;margin-top:30px}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:26px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--red)}
+.card h3{margin-bottom:8px}
+.card p{color:var(--muted);margin-bottom:12px}
+.features{list-style:none;color:var(--muted);font-size:.9rem}
+.features li{margin-bottom:4px}
+.features li::before{content:"\25B8 ";color:var(--red)}
+.timeline{list-style:none;margin-top:26px;max-width:780px}
+.timeline li{position:relative;padding:0 0 22px 34px;color:var(--muted);border-left:1px solid var(--border);margin-left:6px}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--red)}
+.timeline strong{color:var(--text);display:block;margin-bottom:2px}
+form.card input,form.card textarea{width:100%;padding:12px;margin-bottom:14px;background:#0d0d0d;border:1px solid var(--border);border-radius:6px;color:var(--text);font-family:inherit;font-size:1rem}
+form.card input:focus,form.card textarea:focus{outline:none;border-color:var(--red)}
+form.card .btn{width:100%}
+.footer{border-top:1px solid var(--border);padding:28px 6%;text-align:center;color:var(--muted);font-size:.9rem}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:120;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;box-shadow:0 8px 24px rgba(225,6,0,.35)}
+.wa-float:hover{background:#b80500}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){
+.menu-toggle{display:block}
+#navMenu{position:fixed;top:58px;left:0;right:0;flex-direction:column;background:#0d0d0d;border-bottom:1px solid var(--border);padding:18px 6%;gap:14px;display:none}
+#navMenu.open{display:flex}
+.section{padding:70px 6%}
+.hero{padding:110px 6% 60px}
+}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+</head>
+<body>
+
+<header class="navbar" id="navbar">
+  <a href="#" class="logo">BLACK<span>HARD</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">&#9776;</button>
+  <nav id="navMenu">
+    <a href="#services">Layanan</a>
+    <a href="#process">Proses</a>
+    <a href="#rules">Aturan</a>
+    <a href="#contact">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="tag">Jasa desain grafis &middot; Timika &amp; nasional</p>
+    <h1>Desain yang bikin bisnis Anda <span class="red">diingat.</span></h1>
+    <p class="lead">Poster, company profile, kaos, dan materi promo untuk UMKM dan bisnis. Dikerjakan rapi dan cepat.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/6282183001690?text=Halo%20BlackHard%2C%20saya%20mau%20tanya%20soal%20jasa%20desain" class="btn btn-primary" target="_blank" rel="noopener">Chat via WhatsApp</a>
+      <a href="#services" class="btn btn-outline">Lihat layanan</a>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<section id="services" class="section alt">
+  <h2 class="reveal">Layanan <span class="red">Desain</span></h2>
+  <p class="sub reveal">Pilih desain sesuai kebutuhan bisnis Anda.</p>
+  <div class="grid three">
+    <div class="card reveal">
+      <h3>Poster &amp; Materi Promo</h3>
+      <p>Desain promosi yang menarik perhatian dan mudah dipahami.</p>
+      <ul class="features">
+        <li>Poster promo dan poster lowongan kerja</li>
+        <li>Edit desain materi promosi</li>
+        <li>Siap dibagikan di media sosial</li>
+      </ul>
+    </div>
+    <div class="card reveal">
+      <h3>Company Profile</h3>
+      <p>Profil perusahaan yang tampil rapi dan profesional.</p>
+      <ul class="features">
+        <li>Tata letak bersih dan konsisten</li>
+        <li>Sesuai identitas bisnis Anda</li>
+        <li>Untuk presentasi dan proposal</li>
+      </ul>
+    </div>
+    <div class="card reveal">
+      <h3>Kaos &amp; Merchandise</h3>
+      <p>Desain gambar untuk kaos dan merchandise komunitas atau usaha.</p>
+      <ul class="features">
+        <li>Desain kaos untuk sablon</li>
+        <li>Desain merchandise</li>
+        <li>Khusus jasa desain, tidak termasuk produksi</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="section">
+  <h2 class="reveal">Proses <span class="red">Kerja</span></h2>
+  <p class="sub reveal">Alur pengerjaan yang jelas dari pesanan sampai desain jadi.</p>
+  <ol class="timeline">
+    <li class="reveal"><strong>1. Konsultasi</strong> Anda ceritakan kebutuhan, ukuran, dan contoh gaya yang disuka.</li>
+    <li class="reveal"><strong>2. DP 50%</strong> Pengerjaan dimulai setelah DP masuk.</li>
+    <li class="reveal"><strong>3. Pengerjaan</strong> Desain dibuat dan dikirim untuk Anda lihat.</li>
+    <li class="reveal"><strong>4. Revisi</strong> Penyesuaian berdasarkan masukan Anda, maksimal 2x.</li>
+    <li class="reveal"><strong>5. Penyerahan</strong> Pelunasan, lalu desain final dikirim ke Anda.</li>
+  </ol>
+</section>
+
+<section id="rules" class="section alt">
+  <h2 class="reveal">Aturan <span class="red">Kerja</span></h2>
+  <div class="grid three">
+    <div class="card reveal"><h3>Revisi Maksimal 2x</h3><p>Dua kali revisi sudah termasuk dalam harga desain.</p></div>
+    <div class="card reveal"><h3>DP 50%</h3><p>Pengerjaan dimulai setelah DP 50% dibayar, sisanya saat desain selesai.</p></div>
+    <div class="card reveal"><h3>Timika &amp; Nasional</h3><p>Melayani klien di Timika dan seluruh Indonesia secara remote.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2 class="reveal">Hubungi <span class="red">Kami</span></h2>
+  <div class="grid two">
+    <div class="card reveal">
+      <h3>Informasi Kontak</h3>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/6282183001690" target="_blank" rel="noopener">0821-8300-1690</a></p>
+      <p><strong>Email:</strong> <a href="mailto:hallo@blackhard.my.id">hallo@blackhard.my.id</a></p>
+      <p><strong>Jam kerja:</strong> Senin&ndash;Sabtu, 08.00&ndash;20.00 WIT</p>
+      <a href="https://wa.me/6282183001690?text=Halo%20BlackHard%2C%20saya%20ingin%20konsultasi%20desain" target="_blank" rel="noopener" class="btn btn-primary">Chat WhatsApp</a>
+    </div>
+    <form class="card reveal" id="contactForm">
+      <h3>Kirim Pesan</h3>
+      <input type="text" id="name" placeholder="Nama Anda" required>
+      <textarea id="message" rows="4" placeholder="Ceritakan kebutuhan desain Anda" required></textarea>
+      <button type="submit" class="btn btn-primary">Kirim via WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> BlackHard. All rights reserved.</p>
+</footer>
+
+<a href="https://wa.me/6282183001690?text=Halo%20BlackHard%2C%20saya%20mau%20tanya%20soal%20jasa%20desain" class="wa-float" target="_blank" rel="noopener" aria-label="Chat WhatsApp">WA</a>
+
+<script>
+(function () {
+  var WA_NUMBER = "6282183001690";
+
+  var menuToggle = document.getElementById("menuToggle");
+  var navMenu = document.getElementById("navMenu");
+  var navbar = document.getElementById("navbar");
+
+  if (menuToggle && navMenu) {
+    menuToggle.addEventListener("click", function () {
+      navMenu.classList.toggle("open");
+    });
+    navMenu.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () { navMenu.classList.remove("open"); });
+    });
+  }
+
+  if (navbar) {
+    window.addEventListener("scroll", function () {
+      navbar.classList.toggle("scrolled", window.scrollY > 40);
+    });
+  }
+
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    reveals.forEach(function (el) { observer.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("visible"); });
+  }
+
+  var form = document.getElementById("contactForm");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("name").value.trim();
+      var message = document.getElementById("message").value.trim();
+      var text = "Halo BlackHard, saya " + name + ". " + message;
+      window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text), "_blank");
+    });
+  }
+
+  var year = document.getElementById("year");
+  if (year) { year.textContent = new Date().getFullYear(); }
+})();
+</script>
+</body>
+</html>
